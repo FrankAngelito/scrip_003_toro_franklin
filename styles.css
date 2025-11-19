@@ -1,0 +1,36 @@
+.container {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(144, 179, 162);
+    
+}
+
+.demo {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background-color: aqua;
+    gap: 15px;
+}
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    border: 1px solid aqua;
+    border-radius: 5px;  
+    transition: background-color 1s, transform 1s, border 1s;
+    
+} 
+
+
+.central-container  {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.highlight {
+    background-color: beige;
+ }
